@@ -11,31 +11,31 @@ The platform combines exchange-rate analysis, payout estimation, provider-cost m
 REALINR is organised around four principal areas:
 
 **1. Payout Intelligence**
-- Foreign currency to INR conversion.
-- Estimated payout comparisons.
-- Provider fee modelling.
-- Reverse payout calculations.
-- Custom transaction scenarios.
+- Foreign currency to INR conversion
+- Estimated payout comparisons
+- Provider fee modelling
+- Reverse payout calculations
+- Custom transaction scenarios
 
 **2. Currency Intelligence**
-- Historical exchange-rate analysis.
-- Currency performance monitoring.
-- Period-based comparisons.
-- INR currency watchlist.
+- Historical exchange-rate analysis
+- Currency performance monitoring
+- Period-based comparisons
+- INR currency watchlist
 
 **3. Freelancer Workspace**
-- Invoice tracking.
-- Revenue projections.
-- Receipt-goal planning.
-- Batch currency conversion.
-- CSV reporting and invoice generation.
+- Invoice tracking
+- Revenue projections
+- Receipt-goal planning
+- Batch currency conversion
+- CSV reporting and invoice generation
 
 **4. Quantitative Research**
-- FX risk simulation.
-- Execution quality analysis.
-- Portfolio optimisation experiments.
-- Historical data diagnostics.
-- Empirical forecasting benchmarks.
+- FX risk simulation
+- Execution quality analysis
+- Portfolio optimisation experiments
+- Historical data diagnostics
+- Empirical forecasting benchmarks
 
 ## Documentation
 
